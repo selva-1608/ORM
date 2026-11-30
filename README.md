@@ -32,6 +32,7 @@ class CarAdmin(admin.ModelAdmin):
     list_display = ('name', 'model', 'year', 'price')
 
 admin.site.register(Car, CarAdmin)
+
 models.py
 from django.db import models
 from django.contrib import admin
